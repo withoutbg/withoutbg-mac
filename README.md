@@ -14,6 +14,8 @@ A native macOS app powered by **withoutBG Open Weights**. Drag and drop images f
 ![Example 2](sample-results/open-weights/example2.png)
 ![Example 3](sample-results/open-weights/example3.png)
 
+![Dropping a batch of photos onto withoutBG for Mac](images/bulk-process.gif)
+
 **[Open Weights results →](https://withoutbg.com/open-model/results?utm_source=github&utm_medium=readme&utm_campaign=open-weights-v4&utm_content=withoutbg-mac-open-model-results)** · **[Cloud API results →](https://withoutbg.com/pro-model/results?utm_source=github&utm_medium=readme&utm_campaign=open-weights-v4&utm_content=withoutbg-mac-pro-model-results)** · **[Compare →](https://withoutbg.com/compare/withoutbg-open-model-vs-pro-model?utm_source=github&utm_medium=readme&utm_campaign=open-weights-v4&utm_content=withoutbg-mac-compare-withoutbg-open-model-vs-pro-model)**
 
 ## Features
@@ -32,6 +34,8 @@ A native macOS app powered by **withoutBG Open Weights**. Drag and drop images f
 Fix a cutout by painting on it. Right-click a result and choose **Smart Brush…**, paint **Keep** (green) over what went missing and **Remove** (red) over what should go, then press **Apply**. One stroke on an object is enough; the rest of the image stays as it was. Learn which strokes work best in the [Smart Brush guide](https://withoutbg.com/smart-brush?utm_source=github&utm_medium=readme&utm_campaign=open-weights-v4&utm_content=withoutbg-mac-smart-brush).
 
 ![Smart Brush: Keep strokes in green, Remove strokes in red](images/smart-brush.png)
+
+![Smart Brush in action: paint Keep and Remove strokes, then Apply](images/smart-brush-demo.gif)
 
 <sub>Photo by <a href="https://unsplash.com/@busgram?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Büşra Salkım</a> on <a href="https://unsplash.com/photos/the-leaning-tower-of-the-leaning-tower-of-pisa-8AlX-lwVXIE?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a></sub>
 
